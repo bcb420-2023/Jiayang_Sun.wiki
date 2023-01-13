@@ -1,4 +1,0 @@
-# Context
-Docker is a tool that makes it simple for developers, system administrators, and others to run their applications in containers, which are isolated environments that run on the host operating system (usually Linux). One of the main advantages of Docker is that it allows developers to package their applications and all of their dependencies into a single, portable unit. This makes it easier to develop, test, and deploy software. Unlike virtual machines, containers are lightweight and don't require as much system resources, which makes them more efficient.
-# Reference
-- [https://docker-curriculum.com/](https://docker-curriculum.com/)
