@@ -2,6 +2,7 @@ Welcome to the Jiayang_Sun wiki!
 # About Me
 I am a fourth-year bioinformatics student with a passion for understanding the complex systems of genetics and molecular biology through computational methods. I am excited to continue my education and apply my skills to real-world problems.
 Email: [sunjiayang1@hotmail.com](sunjiayang1@hotmail.com)
+School Email: [jiayangdoris.sun@mail.utoronto.ca](jiayangdoris.sun@mail.utoronto.ca)
 # Course Journal
 ## [1. Account Setup](https://github.com/bcb420-2023/Jiayang_Sun/wiki/1.-Account-Setup)
 # Insights!
