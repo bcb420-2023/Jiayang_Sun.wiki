@@ -1,0 +1,5 @@
+<context... >
+;<insight>
+:<date>
+ 
+{{Vspace}}
