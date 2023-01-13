@@ -1,0 +1,1 @@
+This is the Insights! page for BCB420 to record insights in daily studies. 
