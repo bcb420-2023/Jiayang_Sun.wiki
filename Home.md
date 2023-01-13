@@ -4,4 +4,4 @@ I am a fourth-year bioinformatics student with a passion for understanding the c
 Email: [sunjiayang1@hotmail.com](sunjiayang1@hotmail.com)
 # Course Journal
 ## [1. Account Setup](https://github.com/bcb420-2023/Jiayang_Sun/wiki/1.-Account-Setup)
-# Insights!
+# [Insights!](https://github.com/bcb420-2023/Jiayang_Sun/wiki/Insights!)
