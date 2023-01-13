@@ -1,3 +1,4 @@
 Welcome to the Jiayang_Sun wiki!
 # About Me
 I am a fourth-year bioinformatics student with a passion for understanding the complex systems of genetics and molecular biology through computational methods. I am excited to continue my education and apply my skills to real-world problems.
+Email: 
