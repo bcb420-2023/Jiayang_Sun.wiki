@@ -8,6 +8,7 @@ School Email: [jiayangdoris.sun@mail.utoronto.ca](jiayangdoris.sun@mail.utoronto
 ## [2. Docker](https://github.com/bcb420-2023/Jiayang_Sun/wiki/2.-Homework-assignment-(Journal-entry)---Docker)
 ## [3. BCB420 Assignment 1 Journal](https://github.com/bcb420-2023/Jiayang_Sun/wiki/3.-BCB420-Assignment-1-Journal)
 ## [4. Annotation sources](https://github.com/bcb420-2023/Jiayang_Sun/wiki/4.-Homework-assignment-(Journal-entry)---Annotation-sources)
+## [5. G:Profiler](https://github.com/bcb420-2023/Jiayang_Sun/wiki/5.-G:Profiler)
 # Insights!
 ## [1. Account Setup insights](https://github.com/bcb420-2023/Jiayang_Sun/wiki/Insights!)
 
