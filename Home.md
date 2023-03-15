@@ -5,7 +5,8 @@ Email: [sunjiayang1@hotmail.com](sunjiayang1@hotmail.com)<br />
 School Email: [jiayangdoris.sun@mail.utoronto.ca](jiayangdoris.sun@mail.utoronto.ca)
 # Course Journal
 ## [1. Account Setup](https://github.com/bcb420-2023/Jiayang_Sun/wiki/1.-Account-Setup)
-## [2.-Homework-assignment-(Journal-entry)---Docker](https://github.com/bcb420-2023/Jiayang_Sun/wiki/2.-Homework-assignment-(Journal-entry)---Docker)
+## [2. Homework assignment (Journal-entry)---Docker](https://github.com/bcb420-2023/Jiayang_Sun/wiki/2.-Homework-assignment-(Journal-entry)---Docker)
+## [3. BCB420 Assignment 1 Journal](https://github.com/bcb420-2023/Jiayang_Sun/wiki/3.-BCB420-Assignment-1-Journal)
 # Insights!
 ## [1. Account Setup insights](https://github.com/bcb420-2023/Jiayang_Sun/wiki/Insights!)
 
