@@ -10,7 +10,7 @@ School Email: [jiayangdoris.sun@mail.utoronto.ca](jiayangdoris.sun@mail.utoronto
 ## [4. Annotation sources](https://github.com/bcb420-2023/Jiayang_Sun/wiki/4.-Homework-assignment-(Journal-entry)---Annotation-sources)
 ## [5. G:Profiler](https://github.com/bcb420-2023/Jiayang_Sun/wiki/5.-G:Profiler)
 ## [6. BCB420 Assignment 2 Journal](https://github.com/bcb420-2023/Jiayang_Sun/wiki/6.-Assignment-2---Differential-Gene-expression-and-Preliminary-ORA)
-## [7. BCB430 Assignment 3 Journal]
+## [7. BCB430 Assignment 3 Journal](https://github.com/bcb420-2023/Jiayang_Sun/wiki/7.-Assignment-3-Data-set-Pathway-and-Network-Analysis)
 # Insights!
 ## [1. Account Setup insights](https://github.com/bcb420-2023/Jiayang_Sun/wiki/Insights!)
 
